@@ -136,6 +136,14 @@
     ],
     "employment": [
         {
+            "id": 0,
+            "company": "Lloyds Banking Group",
+            "role": "Machine Learning Engineer",
+            "description": "Leading the overhaul of an LLM-based evidence summarisation system that processes medical summaries (IGPR), builds a knowledge graph of extracted evidence, and condenses it into concise summaries for underwriters. Re-architecting the pipeline onto Google Agent Development Kit (ADK) on Google Cloud Platform (GCP), introducing multi-agent workflows to replace the existing monolithic LLM pipeline. Completed the Cambridge Spark AI Bootcamp, covering applied machine learning and AI engineering.",
+            "skills" : ["LLMs", "Knowledge Graphs", "Google ADK", "GCP", "Machine Learning", "AI Engineering"],
+            "dates" : ["PRESENT", "SEPTEMBER 2026"]
+        },
+        {
             "id": 1,
             "company": "Deloitte",
             "role": "Audit - IT Specialist",
@@ -143,7 +151,7 @@
             "dates" : ["MARCH 2026", "SEPTEMBER 2025"]
         },
         {
-            "id": 1,
+            "id": 2,
             "company": "Global Aerospace",
             "role": "Software Development Intern",
             "description": "Created an interface to input and normalize unformatted insurance policy data sent by banks to store in an internal database using Visual Basic and SQL. Created an automated interactive data analysis report system using PowerBI, integrated with the internal database via SQL, allowing for data projections, filtering, and insurance policy comparisons.",
